@@ -1,0 +1,113 @@
+{
+ "_help": "CodeCell 'More games' list shown inside our apps. Order = order on screen. Add new games here (game:true). Upcoming game: set soon:true (pkg can be empty, or its package name if it has pre-registration). icon = https link to a square picture.",
+ "apps": [
+  {
+   "pkg": "com.kalgitraders.dukansearabpati",
+   "name": "Business Game: Shop to Empire",
+   "line": "Grow a tiny shop into a giant business empire",
+   "game": true,
+   "india": false,
+   "soon": false,
+   "icon": "https://ravidhameliya99-arch.github.io/codecell/icons/mg_shop.webp"
+  },
+  {
+   "pkg": "com.kalgitraders.hotelhop",
+   "name": "Hotel Hop: Hotel Business Game",
+   "line": "Build, upgrade and run your own hotels",
+   "game": true,
+   "india": false,
+   "soon": false,
+   "icon": "https://ravidhameliya99-arch.github.io/codecell/icons/mg_hotel.webp"
+  },
+  {
+   "pkg": "com.kalgitraders.jobtotrillionaire",
+   "name": "Startup Life: Become a CEO",
+   "line": "From your first job to the boss of a big company",
+   "game": true,
+   "india": false,
+   "soon": false,
+   "icon": "https://ravidhameliya99-arch.github.io/codecell/icons/mg_startup.webp"
+  },
+  {
+   "pkg": "com.codecell.valleyoflogic",
+   "name": "Star Battle & Binary Puzzles",
+   "line": "Calm logic puzzles that train your brain",
+   "game": true,
+   "india": false,
+   "soon": false,
+   "icon": "https://ravidhameliya99-arch.github.io/codecell/icons/mg_logic.webp"
+  },
+  {
+   "pkg": "com.kalgitraders.slapdash",
+   "name": "Slap Dash: Police Slap Runner",
+   "line": "A funny 3D runner: slap, dodge and escape",
+   "game": true,
+   "india": false,
+   "soon": false,
+   "icon": "https://ravidhameliya99-arch.github.io/codecell/icons/mg_slap.webp"
+  },
+  {
+   "pkg": "com.codecell.swadika",
+   "name": "Thalika: Indian Recipe Book",
+   "line": "Indian recipes with a step-by-step cook mode",
+   "game": false,
+   "india": false,
+   "soon": false,
+   "icon": "https://ravidhameliya99-arch.github.io/codecell/icons/mg_thalika.webp"
+  },
+  {
+   "pkg": "com.dreamhint.app",
+   "name": "Dream Hint: Dream Meaning",
+   "line": "Find out what your dreams mean, offline",
+   "game": false,
+   "india": false,
+   "soon": false,
+   "icon": "https://ravidhameliya99-arch.github.io/codecell/icons/mg_dream.webp"
+  },
+  {
+   "pkg": "com.kahaniraaz.app",
+   "name": "KahaniRaaz: Hindi Stories",
+   "line": "Gripping Hindi stories, chapter by chapter",
+   "game": false,
+   "india": true,
+   "soon": false,
+   "icon": "https://ravidhameliya99-arch.github.io/codecell/icons/mg_kahani.webp"
+  },
+  {
+   "pkg": "com.mangalghadi.app",
+   "name": "Mangal Ghadi: Choghadiya",
+   "line": "Daily choghadiya and panchang in Gujarati",
+   "game": false,
+   "india": true,
+   "soon": false,
+   "icon": "https://ravidhameliya99-arch.github.io/codecell/icons/mg_mangal.webp"
+  },
+  {
+   "pkg": "com.sachojavab.gujaratgk",
+   "name": "Sacho Javab: Gujarati GK Test",
+   "line": "Gujarat GK quiz for govt exams",
+   "game": false,
+   "india": true,
+   "soon": false,
+   "icon": "https://ravidhameliya99-arch.github.io/codecell/icons/mg_sacho.webp"
+  },
+  {
+   "pkg": "com.codecell.upgktest",
+   "name": "UP Mock Test 2027",
+   "line": "Mock tests for UP Police, PET and more",
+   "game": false,
+   "india": true,
+   "soon": false,
+   "icon": "https://ravidhameliya99-arch.github.io/codecell/icons/mg_up.webp"
+  },
+  {
+   "pkg": "com.codecell.biharmocktest",
+   "name": "Bihar Mock Test 2027",
+   "line": "Mock tests for BPSC, BSSC and Bihar Police",
+   "game": false,
+   "india": true,
+   "soon": false,
+   "icon": "https://ravidhameliya99-arch.github.io/codecell/icons/mg_bihar.webp"
+  }
+ ]
+}
